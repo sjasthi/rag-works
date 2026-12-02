@@ -1,0 +1,9 @@
+# secrets
+.env
+# local stuff
+.venv/
+__pycache__/
+*.pyc
+data/
+story_report.txt
+.streamlit/secrets.toml
